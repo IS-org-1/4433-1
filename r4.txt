@@ -1,1 +1,2 @@
 trio
+to both A and B
